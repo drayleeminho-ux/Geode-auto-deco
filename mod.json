@@ -1,0 +1,9 @@
+{
+    "geode": "6.2.0",
+    "gd": { "android": "2.2091", "win": "2.2091" },
+    "id": "yourname.auto-decorator",
+    "name": "Auto Decorator",
+    "version": "v0.1.0",
+    "developer": "yourname",
+    "description": "Seeded, previewable auto decoration for the level editor."
+}
