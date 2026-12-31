@@ -163,7 +163,7 @@ class PreviewBar : public CCMenu {
             float const q[4][2] = {{-15,-15}, {15,-15}, {15,15}, {-15,15}};
             for (int n = 0; n < 4; ++n) {
                 float px = q[n][0] * i.sx, py = q[n][1] * i.sy;
-                v[n] = {i.x + px * cs - py * sn, i.y + px * sn + py * cs};
+                                v[n] = CCPoint(i.x + px * cs - py * sn, i.y + px * sn + py * cs);
             }
             m_ghost->drawPolygon(v, 4, {0, 0, 0, 0}, .5f, i.tone == 0 ? ccColor4F{1, 1, 1, 1} : i.tone == 1 ? ccColor4F{.3f, .85f, 1, 1} : ccColor4F{.1f, .2f, .5f, 1});
         }
